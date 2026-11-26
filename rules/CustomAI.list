@@ -6,6 +6,7 @@
 
 DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,cue.im
 
 # Supplement blackmatrix7 AI categories with previously covered service domains.
 DOMAIN,api.githubcopilot.com
